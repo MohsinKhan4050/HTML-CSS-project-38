@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #ecf0f3;
+}
+
+.social-icons {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.social-icons a {
+    width: 50px;
+    height: 50px;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow:
+        -3px -3px 7px #ffffff,
+        3px 3px 5px #ceced1;
+
+}
+
+.social-icons a:hover {
+    box-shadow:
+        inset 8px 8px 16px #b8bec7,
+        inset -8px -8px 16px #ffffff;
+}
+
+.social-icons a i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    font-size: 20px;
+}
+
+.social-icons a .fa-facebook-f {
+    color: #1877F2;
+}
+
+.social-icons a .fa-twitter {
+    color: #1DA1F2;
+}
+
+.social-icons a .fa-instagram {
+    color: #C13584;
+}
+
+.social-icons a .fa-youtube {
+    color: red;
+}
+
+.social-icons a .fa-github {
+    color: #000;
+}
